@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<test-results xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="nunit_schema_2.5.xsd" name="Pester" total="4" errors="0" failures="0" not-run="0" inconclusive="0" ignored="0" skipped="0" invalid="0" date="2026-12-10" time="15:37:01">
+  <environment cwd="/home/runner/work/PS-Automation/PS-Automation" os-version="7.0.0-1020-azure" clr-version="10.0.15" user="runner" user-domain="" platform="Linux" nunit-version="2.5.8.0" machine-name="runnervmdxvd2" />
+  <culture-info current-culture="" current-uiculture="" />
+  <test-suite type="TestFixture" name="Pester" executed="True" result="Success" success="True" time="0.7752" asserts="0" description="Pester">
+    <results>
+      <test-suite type="TestFixture" name="/home/runner/work/PS-Automation/PS-Automation/tests/Ensure-Directory.Tests.ps1" executed="True" result="Success" success="True" time="0.7752" asserts="0" description="/home/runner/work/PS-Automation/PS-Automation/tests/Ensure-Directory.Tests.ps1">
+        <results>
+          <test-suite type="TestFixture" name="Ensure-Directory" executed="True" result="Success" success="True" time="0.3149" asserts="0" description="Ensure-Directory">
+            <results>
+              <test-case description="creates a directory and missing parents" name="Ensure-Directory.creates a directory and missing parents" time="0.1151" asserts="0" success="True" result="Success" executed="True" />
+              <test-case description="leaves an existing directory and its contents unchanged" name="Ensure-Directory.leaves an existing directory and its contents unchanged" time="0.0739" asserts="0" success="True" result="Success" executed="True" />
+              <test-case description="does not create a directory with WhatIf" name="Ensure-Directory.does not create a directory with WhatIf" time="0.0093" asserts="0" success="True" result="Success" executed="True" />
+              <test-case description="fails when a file already exists at the path" name="Ensure-Directory.fails when a file already exists at the path" time="0.0751" asserts="0" success="True" result="Success" executed="True" />
+            </results>
+          </test-suite>
+        </results>
+      </test-suite>
+    </results>
+  </test-suite>
+</test-results>
